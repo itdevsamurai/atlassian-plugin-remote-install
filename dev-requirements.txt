@@ -12,7 +12,7 @@ babel==2.16.0
     # via mkdocs-material
 black==26.10.1
     # via atlassian-plugin-remote-install (pyproject.toml)
-bracex==2.5
+bracex==3.0
     # via wcmatch
 certifi==2026.10.19
     # via
